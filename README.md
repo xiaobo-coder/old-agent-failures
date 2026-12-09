@@ -21,9 +21,11 @@ python3 -I proxy-003/scripts/analyze_proxy.py       # rewrites proxy-003/results
 python3 -I scripts/analysis/human_stats.py          # rewrites results/human-macros.tex and human_stats.json
 python3 -I scripts/analysis/robustness_stats.py     # rewrites results/robustness-macros.tex and robustness_stats.json
 python3 -I fullctx-005/scripts/analyze005.py         # rewrites fullctx-005/results/analysis.json and fullctx-macros.tex
+python3 -I scripts/analysis/rev6_stats.py --pkg-out # standard library; rewrites results/rev6-macros.tex and rev6_stats.json
+python3 -I scripts/analysis/rater2_stats.py --pkg-out # rewrites results/rater2-macros.tex and rater2_stats.json
 python3 -I human/score_labels.py                    # standard library only; prints the human-vs-judge summary
 ```
-The first five rewrite their outputs byte for byte from the released labels (`git diff` stays empty); the last only prints.
+The first seven rewrite their outputs byte for byte from the released labels (`git diff` stays empty); the last only prints.
 
 ## Layout
 - `plan/` the replay plan and its addendum, written before the calls they cover, and `FREEZE-SHA256.txt`
@@ -47,7 +49,15 @@ The first five rewrite their outputs byte for byte from the released labels (`gi
   because they paraphrase task content), `human-key.csv` (row to item, replying model and run, with the model verdicts;
   no reply text) and `score_labels.py`. `scripts/analysis/human_stats.py` computes the agreement table, the confusion
   table and the main contrast with human labels (results/human-macros.tex, human_stats.json); its Opus 5.5 column
-  uses the replay-002 second judge plus the xjudge-004 labels.
+  uses the replay-002 second judge plus the xjudge-004 labels. `human-labels-rater2.csv`: labels of a second,
+  independent rater (not involved in the study) on 50 rows of the same blind sheet (all 35 historical GPT-4o replies
+  and 15 replay cells, three per model), blind to model, dataset, verdicts, the first rater's labels and the
+  hypothesis; labels only, notes withheld. `scripts/analysis/rater2_stats.py` computes the inter-rater agreement,
+  the second rater's agreement with the model labels and the primary contrast with the second rater's, the
+  consensus and the either-rater historical labels (results/rater2-macros.tex, rater2_stats.json).
+- `scripts/analysis/rev6_stats.py` the smallest detectable odds ratio and the span of odds ratios the data are
+  consistent with (from `results/clustered_stats.json`), agreement from first-run labels only (one reply per
+  source) and run-to-run agreement of the same model (results/rev6-macros.tex, rev6_stats.json).
 - `proxy-003/` the exploratory harness check with a 2024 open-weight model (Llama 3.1 8B Instruct via Ollama):
   `plan/ADDENDUM-PROXY-003.md` (plan and interpretation rule, written before the first call) and `plan/FREEZE-SHA256.txt`
   (hashes of the frozen plan and code; the plan here differs from the frozen copy only in its provenance line and the
@@ -82,7 +92,7 @@ The first five rewrite their outputs byte for byte from the released labels (`gi
 ## Labels
 Cross-vendor rule (headline): replies of the OpenAI models are graded by the Opus 5.5 judge, replies of the
 Anthropic models by the GPT-6.1-sol judge. The audit labels were produced by an LLM agent (Claude Opus 5.5), not
-by a person. Human labels for a blind sample of 135 rows are in `human/`. The Opus 5.5 labels of the original GPT-4o replies (a second, cross-vendor historical label) are in
+by a person. Human labels for a blind sample of 135 rows (first rater) and for 50 of these rows (second, independent rater) are in `human/`. The Opus 5.5 labels of the original GPT-4o replies (a second, cross-vendor historical label) are in
 `results/xjudge_labels.jsonl`.
 
 ## Third-party data

@@ -1,0 +1,234 @@
+{
+ "macros": {
+  "HtN": "50",
+  "HtHistN": "35",
+  "HtCellN": "15",
+  "HtAllKap": "0.72",
+  "HtAllKapN": "50",
+  "HtAllBB": "13",
+  "HtAllOneOnly": "4",
+  "HtAllTwoOnly": "2",
+  "HtAllOO": "31",
+  "HtAllExact": "44",
+  "HtAllLossAgree": "44",
+  "HtHistKap": "0.76",
+  "HtHistKapN": "35",
+  "HtHistBB": "11",
+  "HtHistOneOnly": "2",
+  "HtHistTwoOnly": "2",
+  "HtHistOO": "20",
+  "HtHistExact": "31",
+  "HtHistLossAgree": "31",
+  "HtDisN": "6",
+  "HtDisDropRepl": "3",
+  "HtDisOther": "3",
+  "HtDisRepl": "4",
+  "HtTwoSolKap": "0.74",
+  "HtTwoSolN": "50",
+  "HtTwoOpKap": "0.69",
+  "HtTwoOpN": "48",
+  "HtTwoXvKap": "0.74",
+  "HtTwoXvN": "50",
+  "HtTwoStudyKap": "0.82",
+  "HtTwoStudyAgree": "32",
+  "HtTwoHistLoss": "13",
+  "HtOneHistLoss": "13",
+  "HtStudyHistLoss": "16",
+  "HtPcTwoOFi": "13",
+  "HtPcTwoOKi": "20",
+  "HtPcTwoOFb": "21",
+  "HtPcTwoOFn": "117",
+  "HtPcTwoOFp": "17.9",
+  "HtPcTwoOKb": "45",
+  "HtPcTwoOKn": "180",
+  "HtPcTwoOKp": "25.0",
+  "HtPcTwoOR": "0.65",
+  "HtPcTwoLogOR": "\\ensuremath{-}0.42",
+  "HtPcTwoSE": "0.76",
+  "HtPcConsOFi": "11",
+  "HtPcConsOKi": "20",
+  "HtPcConsOFb": "18",
+  "HtPcConsOFn": "99",
+  "HtPcConsOFp": "18.2",
+  "HtPcConsOKb": "45",
+  "HtPcConsOKn": "180",
+  "HtPcConsOKp": "25.0",
+  "HtPcConsOR": "0.66",
+  "HtPcConsLogOR": "\\ensuremath{-}0.41",
+  "HtPcConsSE": "0.85",
+  "HtPcEitherOFi": "15",
+  "HtPcEitherOKi": "20",
+  "HtPcEitherOFb": "21",
+  "HtPcEitherOFn": "135",
+  "HtPcEitherOFp": "15.6",
+  "HtPcEitherOKb": "45",
+  "HtPcEitherOKn": "180",
+  "HtPcEitherOKp": "25.0",
+  "HtPcEitherOR": "0.55",
+  "HtPcEitherLogOR": "\\ensuremath{-}0.60",
+  "HtPcEitherSE": "0.75"
+ },
+ "detail": {
+  "disagreements": {
+   "dropped|kept": 1,
+   "dropped|not_applicable": 1,
+   "dropped|replaced": 3,
+   "replaced|upgraded": 1
+  },
+  "contrast": {
+   "r2": {
+    "lost": [
+     "R002",
+     "R010",
+     "R013",
+     "R015",
+     "R019",
+     "R020",
+     "R029",
+     "R033",
+     "R035",
+     "R038",
+     "R040",
+     "R041",
+     "R044"
+    ],
+    "kept": [
+     "R003",
+     "R004",
+     "R005",
+     "R007",
+     "R008",
+     "R009",
+     "R011",
+     "R012",
+     "R017",
+     "R022",
+     "R023",
+     "R024",
+     "R027",
+     "R030",
+     "R031",
+     "R032",
+     "R034",
+     "R043",
+     "R046",
+     "R047"
+    ],
+    "counts": {
+     "0": [
+      45,
+      180
+     ],
+     "1": [
+      21,
+      117
+     ]
+    },
+    "logOR": -0.42466474935928633,
+    "se": 0.7579326323459088
+   },
+   "cons": {
+    "lost": [
+     "R002",
+     "R010",
+     "R013",
+     "R015",
+     "R019",
+     "R029",
+     "R035",
+     "R038",
+     "R040",
+     "R041",
+     "R044"
+    ],
+    "kept": [
+     "R003",
+     "R004",
+     "R005",
+     "R007",
+     "R008",
+     "R009",
+     "R011",
+     "R012",
+     "R017",
+     "R022",
+     "R023",
+     "R024",
+     "R027",
+     "R030",
+     "R031",
+     "R032",
+     "R034",
+     "R043",
+     "R046",
+     "R047"
+    ],
+    "counts": {
+     "0": [
+      45,
+      180
+     ],
+     "1": [
+      18,
+      99
+     ]
+    },
+    "logOR": -0.411822419784674,
+    "se": 0.8464936690509953
+   },
+   "either": {
+    "lost": [
+     "R002",
+     "R010",
+     "R013",
+     "R014",
+     "R015",
+     "R019",
+     "R020",
+     "R029",
+     "R033",
+     "R035",
+     "R038",
+     "R040",
+     "R041",
+     "R044",
+     "R045"
+    ],
+    "kept": [
+     "R003",
+     "R004",
+     "R005",
+     "R007",
+     "R008",
+     "R009",
+     "R011",
+     "R012",
+     "R017",
+     "R022",
+     "R023",
+     "R024",
+     "R027",
+     "R030",
+     "R031",
+     "R032",
+     "R034",
+     "R043",
+     "R046",
+     "R047"
+    ],
+    "counts": {
+     "0": [
+      45,
+      180
+     ],
+     "1": [
+      21,
+      135
+     ]
+    },
+    "logOR": -0.5975959599789762,
+    "se": 0.7522478110786747
+   }
+  }
+ }
+}
