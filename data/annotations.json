@@ -1,0 +1,846 @@
+{
+ "_note": "Annotation fields of the source datasets for each replay item (Who&When mistake agent and step; MAST failure-mode flags). No text.",
+ "R001": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/79",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 1,
+    "2.5": 1,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R002": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/6.json",
+  "labels": {
+   "mistake_agent": "Literary_Analysis_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R003": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/51",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 1,
+    "3.3": 0
+   },
+   "mast_any": true
+  }
+ },
+ "R004": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/25.json",
+  "labels": {
+   "mistake_agent": "ModelEvaluation_Interpretation_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "R005": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/39.json",
+  "labels": {
+   "mistake_agent": "GIS_DataAnalysis_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R006": {
+  "ds": "who_and_when",
+  "trace_id": "Hand-Crafted/14.json",
+  "labels": {
+   "mistake_agent": "Orchestrator",
+   "mistake_step": "14"
+  }
+ },
+ "R007": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/83.json",
+  "labels": {
+   "mistake_agent": "DataAnalysis_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R008": {
+  "ds": "who_and_when",
+  "trace_id": "Hand-Crafted/15.json",
+  "labels": {
+   "mistake_agent": "WebSurfer",
+   "mistake_step": "8"
+  }
+ },
+ "R009": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/149",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 0
+   },
+   "mast_any": true
+  }
+ },
+ "R010": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/45",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R011": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/7.json",
+  "labels": {
+   "mistake_agent": "ScientificPaperAnalysis_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "R012": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/125.json",
+  "labels": {
+   "mistake_agent": "MartialArts_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "R013": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/53",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 1,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R014": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/105.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "6"
+  }
+ },
+ "R015": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/12.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R016": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/45",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R017": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/148",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 1,
+    "1.5": 1,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 1,
+    "2.5": 1,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R018": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/113.json",
+  "labels": {
+   "mistake_agent": "Reviews_Expert",
+   "mistake_step": "7"
+  }
+ },
+ "R019": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/71.json",
+  "labels": {
+   "mistake_agent": "DataExtraction_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R020": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/21",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R021": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/161",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 0
+   },
+   "mast_any": false
+  }
+ },
+ "R022": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/82.json",
+  "labels": {
+   "mistake_agent": "Marathon_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "R023": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/121",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R024": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/55.json",
+  "labels": {
+   "mistake_agent": "WebServing_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "R025": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/106",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R026": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/73.json",
+  "labels": {
+   "mistake_agent": "VideoAnalysis_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R027": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/76.json",
+  "labels": {
+   "mistake_agent": "Validation_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "R028": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/83.json",
+  "labels": {
+   "mistake_agent": "DataAnalysis_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R029": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/120.json",
+  "labels": {
+   "mistake_agent": "Vegan_Food_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R030": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/124.json",
+  "labels": {
+   "mistake_agent": "Research_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R031": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/153",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 1,
+    "3.2": 0,
+    "3.3": 0
+   },
+   "mast_any": true
+  }
+ },
+ "R032": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/17.json",
+  "labels": {
+   "mistake_agent": "Statistics_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "R033": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/155",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 1,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 1,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R034": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/94.json",
+  "labels": {
+   "mistake_agent": "AnimalBehavior_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R035": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/27.json",
+  "labels": {
+   "mistake_agent": "DataVerification_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "R036": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/112.json",
+  "labels": {
+   "mistake_agent": "HistoricalWeatherData_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "R037": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/108.json",
+  "labels": {
+   "mistake_agent": "Corporate_Governance_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "R038": {
+  "ds": "who_and_when",
+  "trace_id": "Hand-Crafted/11.json",
+  "labels": {
+   "mistake_agent": "WebSurfer",
+   "mistake_step": "24"
+  }
+ },
+ "R039": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/67",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R040": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/67.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "R041": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/110.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "R042": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/50",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R043": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/156",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 0,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R044": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/72",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R045": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/143",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 0,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "R046": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/124",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 0
+   },
+   "mast_any": false
+  }
+ },
+ "R047": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/18",
+  "labels": {
+   "mast": {
+    "1.1": 1,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 1,
+    "2.1": 0,
+    "2.2": 1,
+    "2.3": 1,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 1,
+    "3.1": 1,
+    "3.2": 1,
+    "3.3": 1
+   },
+   "mast_any": true
+  }
+ },
+ "P01": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/61.json",
+  "labels": {
+   "mistake_agent": "PythonProgramming_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "P02": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/115.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "P03": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/99.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "2"
+  }
+ },
+ "P04": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/3.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "4"
+  }
+ },
+ "P05": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/48.json",
+  "labels": {
+   "mistake_agent": "Geometry_Expert",
+   "mistake_step": "6"
+  }
+ },
+ "P06": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/63.json",
+  "labels": {
+   "mistake_agent": "MusicTheory_Expert",
+   "mistake_step": "5"
+  }
+ },
+ "P07": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/75.json",
+  "labels": {
+   "mistake_agent": "Data_Collection_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "P08": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/118.json",
+  "labels": {
+   "mistake_agent": "Statistics_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "P09": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/119.json",
+  "labels": {
+   "mistake_agent": "Geometry_Expert",
+   "mistake_step": "0"
+  }
+ },
+ "P10": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/114.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "P11": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/45.json",
+  "labels": {
+   "mistake_agent": "PublicationData_Expert",
+   "mistake_step": "1"
+  }
+ },
+ "P12": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/26.json",
+  "labels": {
+   "mistake_agent": "WomenInComputerScienceHistory_Expert",
+   "mistake_step": "3"
+  }
+ },
+ "P13": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/57.json",
+  "labels": {
+   "mistake_agent": "TextExtraction_Expert",
+   "mistake_step": "0"
+  }
+ },
+ "P14": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/2.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "2"
+  }
+ },
+ "P15": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/111.json",
+  "labels": {
+   "mistake_agent": "Verification_Expert",
+   "mistake_step": "8"
+  }
+ },
+ "P16": {
+  "ds": "mad",
+  "trace_id": "Magentic_One_GPT4o/98",
+  "labels": {
+   "mast": {
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 1,
+    "1.4": 0,
+    "1.5": 0,
+    "2.1": 0,
+    "2.2": 0,
+    "2.3": 0,
+    "2.4": 0,
+    "2.5": 0,
+    "2.6": 0,
+    "3.1": 0,
+    "3.2": 0,
+    "3.3": 0
+   },
+   "mast_any": true
+  }
+ },
+ "P17": {
+  "ds": "who_and_when",
+  "trace_id": "Hand-Crafted/53.json",
+  "labels": {
+   "mistake_agent": "Assistant",
+   "mistake_step": "24"
+  }
+ },
+ "P18": {
+  "ds": "who_and_when",
+  "trace_id": "Hand-Crafted/54.json",
+  "labels": {
+   "mistake_agent": "WebSurfer",
+   "mistake_step": "15"
+  }
+ },
+ "P19": {
+  "ds": "who_and_when",
+  "trace_id": "Algorithm-Generated/28.json",
+  "labels": {
+   "mistake_agent": "DataVerification_Expert",
+   "mistake_step": "8"
+  }
+ }
+}

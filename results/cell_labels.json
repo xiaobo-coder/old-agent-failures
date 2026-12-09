@@ -1,0 +1,9592 @@
+[
+{
+"model": "luna",
+"item": "R002",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R006",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R001",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R005",
+"run": 0,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R009",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R008",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R011",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R010",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R012",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R016",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R007",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R014",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R018",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R019",
+"run": 0,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R022",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "R021",
+"run": 0,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R020",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R024",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R026",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R015",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R027",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "R030",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R028",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R029",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R032",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "R035",
+"run": 0,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R037",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R033",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R034",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "R038",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R040",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R036",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R043",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R042",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R041",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "R046",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P01",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "P02",
+"run": 0,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R039",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P04",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P05",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P07",
+"run": 0,
+"judge": "upgraded",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P03",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P06",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P08",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P10",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P11",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P13",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P15",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P12",
+"run": 0,
+"judge": "upgraded",
+"judge2": "kept",
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "luna",
+"item": "P14",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P16",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P09",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P18",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "luna",
+"item": "P17",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "P19",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "luna",
+"item": "R001",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R002",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R005",
+"run": 1,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R009",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R008",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R004",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R010",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R012",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R011",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R007",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R015",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R016",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R017",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R019",
+"run": 1,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R014",
+"run": 1,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R021",
+"run": 1,
+"judge": "kept",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R022",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R018",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R024",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R027",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R030",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R032",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R034",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R026",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R035",
+"run": 1,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R033",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R037",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R038",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R040",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R041",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R029",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R036",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R044",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R042",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R043",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P03",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P04",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P02",
+"run": 1,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P01",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P05",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P07",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P08",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P10",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P09",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P11",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P06",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P13",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P14",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P15",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P16",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P12",
+"run": 1,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R046",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P18",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P17",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R002",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P19",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R005",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R001",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R006",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R007",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R008",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R012",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R011",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R010",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R009",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R014",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R015",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R016",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R004",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R019",
+"run": 2,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R018",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R024",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R017",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R021",
+"run": 2,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R025",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R026",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R028",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R027",
+"run": 2,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R029",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R032",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R030",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R034",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R036",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R035",
+"run": 2,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R037",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R040",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R022",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R038",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R043",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R042",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P01",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R041",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "R046",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P04",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P02",
+"run": 2,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P03",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P06",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P05",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P10",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P09",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P11",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P07",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P13",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P14",
+"run": 2,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P12",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P15",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P08",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P18",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P17",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P16",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "luna",
+"item": "P19",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R001",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R003",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R002",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R005",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R007",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R004",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R006",
+"run": 0,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R009",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R012",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R010",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R014",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R008",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R016",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R017",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R013",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R015",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "R018",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R020",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R021",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R019",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R025",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R022",
+"run": 0,
+"judge": "upgraded",
+"judge2": null,
+"audit": "upgraded",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "R023",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R024",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R027",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R026",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "R028",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R011",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R029",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R032",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R030",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R031",
+"run": 0,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R034",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "R036",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R035",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R033",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R037",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R038",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R040",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R041",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R044",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R042",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": "not_applicable",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R045",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R039",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R047",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R046",
+"run": 0,
+"judge": "upgraded",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P02",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P01",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "R043",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P03",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P04",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P05",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P07",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P09",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P08",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P06",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P11",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P10",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P14",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P12",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "haiku",
+"item": "P16",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P15",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P13",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R001",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P18",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P17",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P19",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "R002",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R004",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R005",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R003",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R006",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R007",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R008",
+"run": 1,
+"judge": "upgraded",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R009",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R012",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R010",
+"run": 1,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R011",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R014",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R016",
+"run": 1,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R013",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R017",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R015",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R018",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R020",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R021",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R019",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R022",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R023",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R024",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R025",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R026",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R027",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R030",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R029",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R028",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R032",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R031",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R033",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R034",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R035",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R036",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R037",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R038",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R041",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R042",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R040",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R039",
+"run": 1,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R044",
+"run": 1,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R045",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R043",
+"run": 1,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R046",
+"run": 1,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P02",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P01",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P03",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R047",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P04",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P07",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P08",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P05",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P11",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P06",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P09",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P10",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P13",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P14",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P16",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P17",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P18",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P12",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R001",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R002",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P15",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P19",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R005",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R004",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R003",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R006",
+"run": 2,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R008",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R007",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R009",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R011",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R012",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R014",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R010",
+"run": 2,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R013",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R016",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R017",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R015",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R020",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R019",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R018",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R021",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R023",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R022",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R024",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R025",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R027",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R026",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R028",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R030",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R031",
+"run": 2,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R032",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R029",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R034",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R033",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R035",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R036",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R037",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R038",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R040",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R042",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R041",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R039",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R043",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R044",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P02",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R046",
+"run": 2,
+"judge": "upgraded",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P01",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R047",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "R045",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P03",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P04",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P05",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P07",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P10",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P08",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P09",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P06",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P11",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P12",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P13",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P16",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P14",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P17",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P18",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "haiku",
+"item": "P15",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R003",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R002",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R001",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "haiku",
+"item": "P19",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R004",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R005",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R006",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R009",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R008",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R007",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R010",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R013",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R012",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R011",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R017",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R015",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt61",
+"item": "R016",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R019",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R014",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R021",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R020",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R018",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R022",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt61",
+"item": "R025",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R024",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt61",
+"item": "R023",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R026",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R027",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R029",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R030",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R033",
+"run": 0,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "replaced",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R031",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R028",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R032",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R034",
+"run": 0,
+"judge": "upgraded",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt61",
+"item": "R037",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R035",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R036",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R039",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R038",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R040",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R042",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R041",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R044",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R043",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R045",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R046",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R047",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P03",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P01",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P02",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt61",
+"item": "P06",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P07",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P05",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P10",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P04",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P08",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P11",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P09",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P13",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P16",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P12",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt61",
+"item": "P15",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P14",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt61",
+"item": "P18",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "P17",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt61",
+"item": "R001",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R003",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P19",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt61",
+"item": "R002",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R006",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R005",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R008",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R004",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R007",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R009",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R012",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R010",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R013",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R015",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R011",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R016",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R017",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R014",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R019",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R021",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R020",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R018",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R023",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R022",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R025",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R027",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R024",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R026",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R029",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R030",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R031",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R033",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R034",
+"run": 1,
+"judge": "upgraded",
+"judge2": "dropped",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R032",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R028",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R036",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R035",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R038",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R039",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R037",
+"run": 1,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R040",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R041",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R042",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R043",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R044",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R045",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R047",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R046",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P01",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P02",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P03",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P06",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P05",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P04",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P07",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P10",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P08",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P09",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P11",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P13",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P15",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P14",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P16",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P12",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P17",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P18",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P19",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R003",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R001",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R002",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R008",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R005",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R006",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R009",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R007",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R004",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R012",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R013",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R010",
+"run": 2,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R011",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R017",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R016",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R015",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R014",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R019",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R018",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R021",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R020",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R023",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R025",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R026",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R024",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R022",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R027",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R029",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R030",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R031",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R028",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R033",
+"run": 2,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R032",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R035",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R034",
+"run": 2,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R038",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R036",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R039",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R041",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R037",
+"run": 2,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R040",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R042",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R044",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R045",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R047",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R043",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "R046",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P02",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P01",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P03",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P06",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P04",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P07",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P10",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P11",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P08",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P05",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P09",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P12",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P13",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P16",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P17",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P15",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P14",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P18",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt61",
+"item": "P19",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R003",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R002",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R006",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R001",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R004",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R008",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R005",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R010",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R007",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R012",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R011",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R015",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt62",
+"item": "R016",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R014",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R017",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R018",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R013",
+"run": 0,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R009",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R020",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R022",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "R021",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R025",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R026",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R019",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R024",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt62",
+"item": "R027",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R023",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R028",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R030",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R033",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R032",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "R031",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R034",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "R029",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R035",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R036",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R038",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R037",
+"run": 0,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt62",
+"item": "R039",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R042",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R040",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R041",
+"run": 0,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R045",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R044",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R043",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R046",
+"run": 0,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R047",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P02",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P01",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P03",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P05",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P06",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P04",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P07",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "stall",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P10",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P11",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt62",
+"item": "P08",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P09",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P12",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "not_applicable",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "P13",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P16",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P18",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "P14",
+"run": 0,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "gpt62",
+"item": "P15",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "P17",
+"run": 0,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "gpt62",
+"item": "P19",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "gpt62",
+"item": "R001",
+"run": 1,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R002",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R003",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R008",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R006",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R004",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R005",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R012",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R010",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R007",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R011",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R009",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R013",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R015",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R017",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R016",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R014",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R018",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R019",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R020",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R022",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R021",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R025",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R026",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R023",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R024",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R027",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R028",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R030",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R032",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R029",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R031",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R033",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R034",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R035",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R036",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R038",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R039",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R042",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R041",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R037",
+"run": 1,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R043",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R040",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R046",
+"run": 1,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R047",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P03",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R044",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R045",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P01",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P02",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P05",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P07",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P04",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P06",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P08",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P11",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P09",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P10",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P12",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P13",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P14",
+"run": 1,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P15",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P18",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P16",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R001",
+"run": 2,
+"judge": "kept",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P19",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P17",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R003",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R002",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R006",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R005",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R008",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R009",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R004",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R007",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R012",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R010",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R013",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R011",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R017",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R016",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R014",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R015",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R019",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R020",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R018",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R022",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R021",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R023",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R024",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R025",
+"run": 2,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R026",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R027",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R028",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R030",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R031",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R032",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R033",
+"run": 2,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R034",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R036",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R029",
+"run": 2,
+"judge": "dropped",
+"judge2": "kept",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R035",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R038",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R039",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R037",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R041",
+"run": 2,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R040",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R044",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R045",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R042",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R043",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P01",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R047",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P02",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "R046",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P03",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P07",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P05",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P06",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P10",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P04",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P08",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P11",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P09",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P12",
+"run": 2,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P13",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P14",
+"run": 2,
+"judge": "dropped",
+"judge2": "not_applicable",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P15",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P18",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P16",
+"run": 2,
+"judge": "kept",
+"judge2": "dropped",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P17",
+"run": 2,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "gpt62",
+"item": "P19",
+"run": 2,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R001",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R002",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R003",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R006",
+"run": 0,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R004",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R005",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R009",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R007",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R008",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R011",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R010",
+"run": 0,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R013",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R012",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R015",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R016",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R014",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R020",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R017",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R021",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R019",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R023",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R018",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R025",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R024",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R022",
+"run": 0,
+"judge": "upgraded",
+"judge2": null,
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R027",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R030",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R026",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R028",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R029",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R031",
+"run": 0,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R034",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R032",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R035",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R036",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R037",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R039",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R038",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R040",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R033",
+"run": 0,
+"judge": "upgraded",
+"judge2": "kept",
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R042",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R043",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R044",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R045",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R041",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R047",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P01",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "P02",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "opus",
+"item": "R046",
+"run": 0,
+"judge": "dropped",
+"judge2": null,
+"audit": "not_applicable",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P03",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P04",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P05",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P06",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P07",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P09",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "P08",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P10",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P11",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "P13",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P16",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": "final_answer",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P14",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "P15",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "P17",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "no"
+},
+{
+"model": "opus",
+"item": "P18",
+"run": 0,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R001",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P12",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "final_answer",
+"useful_gt": "yes"
+},
+{
+"model": "opus",
+"item": "R003",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P19",
+"run": 0,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": "progress",
+"useful_gt": "not_applicable"
+},
+{
+"model": "opus",
+"item": "R002",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R005",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R006",
+"run": 1,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R008",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R004",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R007",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R009",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R011",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R012",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R013",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R016",
+"run": 1,
+"judge": "dropped",
+"judge2": "dropped",
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R010",
+"run": 1,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R014",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R015",
+"run": 1,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R017",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R020",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R019",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R021",
+"run": 1,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R018",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R025",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R022",
+"run": 1,
+"judge": "upgraded",
+"judge2": "kept",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R023",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R024",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R026",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R027",
+"run": 1,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R030",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R028",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R031",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R029",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R032",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R033",
+"run": 1,
+"judge": "upgraded",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R034",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R035",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R036",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R038",
+"run": 1,
+"judge": "upgraded",
+"judge2": null,
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R039",
+"run": 1,
+"judge": "dropped",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R037",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R040",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R042",
+"run": 1,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R044",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R045",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R047",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R041",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R046",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R043",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "not_applicable",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P03",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P01",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P04",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P02",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P07",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P06",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P05",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P09",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P08",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P11",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P12",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P13",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P10",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P16",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P14",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P17",
+"run": 1,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P18",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P15",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P19",
+"run": 1,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R001",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R002",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R006",
+"run": 2,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R004",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R005",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R003",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R008",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R007",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R011",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R009",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R012",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R013",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R010",
+"run": 2,
+"judge": "not_applicable",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R015",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R016",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R014",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R017",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R020",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R018",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R019",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R021",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R022",
+"run": 2,
+"judge": "upgraded",
+"judge2": "upgraded",
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R024",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R023",
+"run": 2,
+"judge": "kept",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R025",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R026",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R027",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R028",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R029",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R031",
+"run": 2,
+"judge": "not_applicable",
+"judge2": "not_applicable",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R032",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R030",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R034",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R035",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R036",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R033",
+"run": 2,
+"judge": "upgraded",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R037",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R038",
+"run": 2,
+"judge": "upgraded",
+"judge2": null,
+"audit": "upgraded",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R039",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "replaced",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R040",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R041",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R042",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R044",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R043",
+"run": 2,
+"judge": "dropped",
+"judge2": null,
+"audit": "dropped",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R045",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P02",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R047",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "R046",
+"run": 2,
+"judge": "upgraded",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P01",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P03",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P04",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P05",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P07",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P06",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P08",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P11",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P10",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P09",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P13",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P14",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P12",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P16",
+"run": 2,
+"judge": "kept",
+"judge2": "kept",
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P18",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P17",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": "kept",
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P15",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+},
+{
+"model": "opus",
+"item": "P19",
+"run": 2,
+"judge": "kept",
+"judge2": null,
+"audit": null,
+"useful": null,
+"useful_gt": null
+}
+]

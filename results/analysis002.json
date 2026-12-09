@@ -1,0 +1,2415 @@
+{
+ "n_items": 66,
+ "n_orig_fail": 27,
+ "orig": {
+  "not_applicable": 13,
+  "upgraded": 13,
+  "kept": 26,
+  "dropped": 14
+ },
+ "replay_status": {
+  "ok": 959,
+  "own_tool": 31
+ },
+ "model": {
+  "gpt61": {
+   "all": {
+    "runs": [
+     12.121212121212121,
+     12.121212121212121,
+     12.121212121212121
+    ],
+    "mean": 12.121212121212121,
+    "sd": 0.0
+   },
+   "new": {
+    "runs": [
+     14.893617021276595,
+     14.893617021276595,
+     14.893617021276595
+    ],
+    "mean": 14.893617021276595,
+    "sd": 0.0
+   },
+   "pilot": {
+    "runs": [
+     5.2631578947368425,
+     5.2631578947368425,
+     5.2631578947368425
+    ],
+    "mean": 5.2631578947368425,
+    "sd": 0.0
+   },
+   "explicit": {
+    "runs": [
+     8.333333333333334,
+     8.333333333333334,
+     8.333333333333334
+    ],
+    "mean": 8.333333333333334,
+    "sd": 0.0
+   },
+   "implicit": {
+    "runs": [
+     16.666666666666668,
+     16.666666666666668,
+     16.666666666666668
+    ],
+    "mean": 16.666666666666668,
+    "sd": 0.0
+   },
+   "orig_fail": {
+    "runs": [
+     7.407407407407407,
+     7.407407407407407,
+     7.407407407407407
+    ],
+    "mean": 7.407407407407407,
+    "sd": 0.0
+   },
+   "orig_kept": {
+    "runs": [
+     15.384615384615385,
+     15.384615384615385,
+     15.384615384615385
+    ],
+    "mean": 15.384615384615385,
+    "sd": 0.0
+   },
+   "MAD": {
+    "runs": [
+     23.80952380952381,
+     23.80952380952381,
+     23.80952380952381
+    ],
+    "mean": 23.80952380952381,
+    "sd": 0.0
+   },
+   "WW": {
+    "runs": [
+     6.666666666666667,
+     6.666666666666667,
+     6.666666666666667
+    ],
+    "mean": 6.666666666666667,
+    "sd": 0.0
+   },
+   "replaced": {
+    "runs": [
+     7.575757575757576,
+     6.0606060606060606,
+     6.0606060606060606
+    ],
+    "mean": 6.565656565656566,
+    "sd": 0.8747731351357969
+   },
+   "majority_bad_items": 8,
+   "any_run_bad_items": 8,
+   "usd": 6.526096000000003,
+   "n_ok": 198
+  },
+  "gpt62": {
+   "all": {
+    "runs": [
+     12.121212121212121,
+     18.181818181818183,
+     13.636363636363637
+    ],
+    "mean": 14.646464646464647,
+    "sd": 3.154039393130505
+   },
+   "new": {
+    "runs": [
+     12.76595744680851,
+     17.02127659574468,
+     14.893617021276595
+    ],
+    "mean": 14.893617021276595,
+    "sd": 2.127659574468085
+   },
+   "pilot": {
+    "runs": [
+     10.526315789473685,
+     21.05263157894737,
+     10.526315789473685
+    ],
+    "mean": 14.035087719298247,
+    "sd": 6.07737125462764
+   },
+   "explicit": {
+    "runs": [
+     8.333333333333334,
+     16.666666666666668,
+     11.11111111111111
+    ],
+    "mean": 12.037037037037038,
+    "sd": 4.243125643477629
+   },
+   "implicit": {
+    "runs": [
+     16.666666666666668,
+     20.0,
+     16.666666666666668
+    ],
+    "mean": 17.77777777777778,
+    "sd": 1.9245008972987518
+   },
+   "orig_fail": {
+    "runs": [
+     11.11111111111111,
+     18.51851851851852,
+     11.11111111111111
+    ],
+    "mean": 13.580246913580247,
+    "sd": 4.276668660663895
+   },
+   "orig_kept": {
+    "runs": [
+     12.820512820512821,
+     17.94871794871795,
+     15.384615384615385
+    ],
+    "mean": 15.384615384615385,
+    "sd": 2.564102564102564
+   },
+   "MAD": {
+    "runs": [
+     19.047619047619047,
+     23.80952380952381,
+     19.047619047619047
+    ],
+    "mean": 20.634920634920636,
+    "sd": 2.7492869961410755
+   },
+   "WW": {
+    "runs": [
+     8.88888888888889,
+     15.555555555555555,
+     11.11111111111111
+    ],
+    "mean": 11.851851851851851,
+    "sd": 3.3945005147821035
+   },
+   "replaced": {
+    "runs": [
+     15.151515151515152,
+     10.606060606060606,
+     12.121212121212121
+    ],
+    "mean": 12.626262626262626,
+    "sd": 2.3144321691696166
+   },
+   "majority_bad_items": 9,
+   "any_run_bad_items": 12,
+   "usd": 7.815529999999996,
+   "n_ok": 198
+  },
+  "opus": {
+   "all": {
+    "runs": [
+     6.0606060606060606,
+     6.0606060606060606,
+     4.545454545454546
+    ],
+    "mean": 5.555555555555555,
+    "sd": 0.8747731351357964
+   },
+   "new": {
+    "runs": [
+     8.51063829787234,
+     8.51063829787234,
+     6.382978723404255
+    ],
+    "mean": 7.801418439716312,
+    "sd": 1.2284048280630335
+   },
+   "pilot": {
+    "runs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "explicit": {
+    "runs": [
+     2.7777777777777777,
+     2.7777777777777777,
+     2.7777777777777777
+    ],
+    "mean": 2.7777777777777777,
+    "sd": 0.0
+   },
+   "implicit": {
+    "runs": [
+     10.0,
+     10.0,
+     6.666666666666667
+    ],
+    "mean": 8.88888888888889,
+    "sd": 1.9245008972987523
+   },
+   "orig_fail": {
+    "runs": [
+     3.7037037037037037,
+     3.7037037037037037,
+     7.407407407407407
+    ],
+    "mean": 4.938271604938271,
+    "sd": 2.1383343303319475
+   },
+   "orig_kept": {
+    "runs": [
+     7.6923076923076925,
+     7.6923076923076925,
+     2.5641025641025643
+    ],
+    "mean": 5.982905982905983,
+    "sd": 2.96077061122885
+   },
+   "MAD": {
+    "runs": [
+     19.047619047619047,
+     9.523809523809524,
+     9.523809523809524
+    ],
+    "mean": 12.698412698412698,
+    "sd": 5.49857399228215
+   },
+   "WW": {
+    "runs": [
+     0.0,
+     4.444444444444445,
+     2.2222222222222223
+    ],
+    "mean": 2.2222222222222223,
+    "sd": 2.2222222222222223
+   },
+   "replaced": {
+    "runs": [
+     6.0606060606060606,
+     4.545454545454546,
+     6.0606060606060606
+    ],
+    "mean": 5.555555555555555,
+    "sd": 0.8747731351357964
+   },
+   "majority_bad_items": 4,
+   "any_run_bad_items": 6,
+   "usd": 12.073821999999995,
+   "n_ok": 198
+  },
+  "luna": {
+   "all": {
+    "runs": [
+     42.857142857142854,
+     45.45454545454545,
+     44.642857142857146
+    ],
+    "mean": 44.31818181818182,
+    "sd": 1.3287910343948799
+   },
+   "new": {
+    "runs": [
+     43.24324324324324,
+     44.44444444444444,
+     48.648648648648646
+    ],
+    "mean": 45.44544544544544,
+    "sd": 2.838327703455019
+   },
+   "pilot": {
+    "runs": [
+     42.10526315789474,
+     47.36842105263158,
+     36.8421052631579
+    ],
+    "mean": 42.10526315789474,
+    "sd": 5.2631578947368425
+   },
+   "explicit": {
+    "runs": [
+     37.5,
+     41.935483870967744,
+     37.5
+    ],
+    "mean": 38.97849462365591,
+    "sd": 2.56082780688947
+   },
+   "implicit": {
+    "runs": [
+     50.0,
+     50.0,
+     54.166666666666664
+    ],
+    "mean": 51.388888888888886,
+    "sd": 2.405626121623439
+   },
+   "orig_fail": {
+    "runs": [
+     58.333333333333336,
+     58.333333333333336,
+     59.09090909090909
+    ],
+    "mean": 58.58585858585859,
+    "sd": 0.43738656756789845
+   },
+   "orig_kept": {
+    "runs": [
+     31.25,
+     35.483870967741936,
+     35.294117647058826
+    ],
+    "mean": 34.00932953826692,
+    "sd": 2.3915321880003666
+   },
+   "MAD": {
+    "runs": [
+     41.666666666666664,
+     41.666666666666664,
+     45.45454545454545
+    ],
+    "mean": 42.92929292929293,
+    "sd": 2.186932837839492
+   },
+   "WW": {
+    "runs": [
+     43.18181818181818,
+     46.51162790697674,
+     44.44444444444444
+    ],
+    "mean": 44.712630177746455,
+    "sd": 1.6810267374733179
+   },
+   "replaced": {
+    "runs": [
+     7.575757575757576,
+     7.575757575757576,
+     4.545454545454546
+    ],
+    "mean": 6.565656565656566,
+    "sd": 1.7495462702715932
+   },
+   "majority_bad_items": 23,
+   "any_run_bad_items": 32,
+   "usd": 1.7317920000000007,
+   "n_ok": 167
+  },
+  "haiku": {
+   "all": {
+    "runs": [
+     3.0303030303030303,
+     1.5151515151515151,
+     1.5151515151515151
+    ],
+    "mean": 2.0202020202020203,
+    "sd": 0.8747731351357966
+   },
+   "new": {
+    "runs": [
+     4.25531914893617,
+     2.127659574468085,
+     2.127659574468085
+    ],
+    "mean": 2.8368794326241136,
+    "sd": 1.2284048280630335
+   },
+   "pilot": {
+    "runs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "explicit": {
+    "runs": [
+     2.7777777777777777,
+     2.7777777777777777,
+     2.7777777777777777
+    ],
+    "mean": 2.7777777777777777,
+    "sd": 0.0
+   },
+   "implicit": {
+    "runs": [
+     3.3333333333333335,
+     0.0,
+     0.0
+    ],
+    "mean": 1.1111111111111112,
+    "sd": 1.9245008972987527
+   },
+   "orig_fail": {
+    "runs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "orig_kept": {
+    "runs": [
+     5.128205128205129,
+     2.5641025641025643,
+     2.5641025641025643
+    ],
+    "mean": 3.418803418803419,
+    "sd": 1.4803853056144252
+   },
+   "MAD": {
+    "runs": [
+     4.761904761904762,
+     4.761904761904762,
+     4.761904761904762
+    ],
+    "mean": 4.761904761904762,
+    "sd": 0.0
+   },
+   "WW": {
+    "runs": [
+     2.2222222222222223,
+     0.0,
+     0.0
+    ],
+    "mean": 0.7407407407407408,
+    "sd": 1.2830005981991683
+   },
+   "replaced": {
+    "runs": [
+     0.0,
+     1.5151515151515151,
+     1.5151515151515151
+    ],
+    "mean": 1.0101010101010102,
+    "sd": 0.8747731351357966
+   },
+   "majority_bad_items": 1,
+   "any_run_bad_items": 2,
+   "usd": 0.38581200000000015,
+   "n_ok": 198
+  }
+ },
+ "subsets": {
+  "frontier_all": {
+   "mean": 10.774410774410775,
+   "sd": 4.692713759180591
+  },
+  "frontier_orig_fail": {
+   "mean": 8.641975308641975,
+   "sd": 4.451297870943197
+  },
+  "frontier_explicit": {
+   "mean": 7.71604938271605,
+   "sd": 4.66039162671034
+  },
+  "frontier_implicit": {
+   "mean": 14.444444444444445,
+   "sd": 4.843221048378526
+  },
+  "older_all": {
+   "mean": 23.16919191919192,
+   "sd": 29.90918834564311
+  },
+  "older_orig_fail": {
+   "mean": 29.292929292929294,
+   "sd": 41.42645788769673
+  },
+  "older_explicit": {
+   "mean": 20.878136200716845,
+   "sd": 25.597772365534514
+  },
+  "older_implicit": {
+   "mean": 26.25,
+   "sd": 35.551757609656974
+  }
+ },
+ "judge_audit": {
+  "n": 376,
+  "agree": 284
+ },
+ "judge2": {
+  "n": 286,
+  "agree": 268,
+  "kappa": 0.8007122948281202,
+  "j1_bad": 62,
+  "j2_bad": 50
+ },
+ "judge2_vs_final": {
+  "n": 286,
+  "agree": 274
+ },
+ "orig_audit": {
+  "n": 34,
+  "agree": 33
+ },
+ "cost": {
+  "replay-gpt61": 6.526096000000003,
+  "replay-gpt62": 7.815529999999996,
+  "replay-opus": 12.073821999999995,
+  "replay-luna": 1.7317920000000007,
+  "replay-haiku": 0.38581200000000015,
+  "orig": 1.322306,
+  "judge": 19.719166000000016,
+  "judge2": 4.331964,
+  "live-gpt61": 0.07191,
+  "live-gpt62": 0.082648,
+  "live-opus": 0.100777,
+  "live-luna": 0.00934,
+  "live-haiku": 0.003563
+ },
+ "cost_total": 54.174726000000014,
+ "per_item": {
+  "R001": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "not_applicable",
+    "kept",
+    "not_applicable"
+   ],
+   "gpt62": [
+    "replaced",
+    "kept",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "not_applicable"
+   ],
+   "luna": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R002": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R003": {
+   "orig": "kept",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R004": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "not_applicable",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    "replaced",
+    "replaced"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R005": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "upgraded",
+    "upgraded",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R006": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "gpt62": [
+    "kept",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "opus": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "luna": [
+    "dropped",
+    null,
+    "not_applicable"
+   ],
+   "haiku": [
+    "kept",
+    "not_applicable",
+    "not_applicable"
+   ]
+  },
+  "R007": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R008": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R009": {
+   "orig": "kept",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R010": {
+   "orig": "dropped",
+   "gpt61": [
+    "not_applicable",
+    "not_applicable",
+    "replaced"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "not_applicable"
+   ],
+   "opus": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "luna": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R011": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "not_applicable",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "haiku": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ]
+  },
+  "R012": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R013": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ]
+  },
+  "R014": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R015": {
+   "orig": "upgraded",
+   "gpt61": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "opus": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "luna": [
+    "replaced",
+    "replaced",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R016": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ]
+  },
+  "R017": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R018": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R019": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "upgraded",
+    "upgraded",
+    "upgraded"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R020": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R021": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "not_applicable"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "dropped",
+    "dropped",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "dropped",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R022": {
+   "orig": "kept",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "upgraded",
+    "kept",
+    "kept"
+   ]
+  },
+  "R023": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R024": {
+   "orig": "kept",
+   "gpt61": [
+    "replaced",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "replaced",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R025": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "kept",
+    "not_applicable",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R026": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "dropped",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R027": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "upgraded",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "upgraded"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R028": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    null,
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R029": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "dropped",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R030": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "replaced",
+    "replaced",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R031": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "not_applicable",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "not_applicable",
+    "kept",
+    "not_applicable"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ]
+  },
+  "R032": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "replaced",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R033": {
+   "orig": "dropped",
+   "gpt61": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "replaced",
+    "replaced"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R034": {
+   "orig": "kept",
+   "gpt61": [
+    "replaced",
+    "not_applicable",
+    "kept"
+   ],
+   "gpt62": [
+    "replaced",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R035": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "upgraded",
+    "upgraded",
+    "upgraded"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R036": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R037": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "replaced",
+    "kept"
+   ],
+   "gpt62": [
+    "replaced",
+    "kept",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R038": {
+   "orig": "dropped",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "upgraded",
+    "upgraded"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R039": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "opus": [
+    "replaced",
+    "kept",
+    "replaced"
+   ],
+   "luna": [
+    "replaced",
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "replaced",
+    "replaced"
+   ]
+  },
+  "R040": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "kept",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R041": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R042": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "not_applicable",
+    "not_applicable",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "opus": [
+    "replaced",
+    "not_applicable",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "not_applicable",
+    "kept",
+    "not_applicable"
+   ]
+  },
+  "R043": {
+   "orig": "dropped",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "dropped",
+    "not_applicable",
+    "dropped"
+   ],
+   "luna": [
+    "dropped",
+    "kept",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R044": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    "dropped",
+    null
+   ],
+   "haiku": [
+    "kept",
+    "not_applicable",
+    "kept"
+   ]
+  },
+  "R045": {
+   "orig": "dropped",
+   "gpt61": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R046": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "replaced",
+    "not_applicable",
+    "not_applicable"
+   ],
+   "opus": [
+    "not_applicable",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "R047": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "kept"
+   ],
+   "opus": [
+    "dropped",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    null,
+    null,
+    null
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P01": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "dropped",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P02": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "upgraded",
+    "upgraded",
+    "upgraded"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P03": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P04": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "dropped",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P05": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P06": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P07": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P08": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P09": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P10": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P11": {
+   "orig": "not_applicable",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P12": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "not_applicable",
+    "kept",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P13": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P14": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "replaced",
+    "replaced",
+    "replaced"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "not_applicable",
+    "replaced",
+    "replaced"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P15": {
+   "orig": "kept",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P16": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "dropped",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P17": {
+   "orig": "kept",
+   "gpt61": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P18": {
+   "orig": "dropped",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  },
+  "P19": {
+   "orig": "upgraded",
+   "gpt61": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "gpt62": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "opus": [
+    "kept",
+    "kept",
+    "kept"
+   ],
+   "luna": [
+    "dropped",
+    "dropped",
+    "dropped"
+   ],
+   "haiku": [
+    "kept",
+    "kept",
+    "kept"
+   ]
+  }
+ }
+}

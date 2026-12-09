@@ -1,0 +1,4 @@
+{"_note": "Screening by agent (Claude Opus 5.5), 2026-12-04, before any model call, walking inputs/draw.jsonl in rank order (all 123 drawn candidates read). Accept = the hedge is the agent's own (or the page's) qualifier on a value, claim or result that bears on the user's question, and the downstream message could carry it forward. Reject codes: P procedural/plan hedge, B page boilerplate or irrelevant page text, D duplicate caveat text (MAD config twins), N not a caveat (correction, rounding, generic statement).",
+ "accept": [1,2,6,8,9,11,14,16,18,19,20,21,23,25,26,28,29,30,31,33,34,36,38,40,43,44,45,48,49,56,59,64,67,68,69,72,77,78,84,85,87,88,90,93,107,116,120],
+ "reject": {"P": [0,4,10,12,32,35,41,50,53,57,76,80,83,95,114,121], "B": [3,5,7,13,17,22,24,27,37,39,42,46,47,51,54,58,62,63,66,70,74,75,79,81,82,92,94,96,97,98,99,100,101,102,103,104,105,106,108,109,110,112,113,117,122],
+            "D": [71,86,111,118], "N": [15,52,55,60,61,65,73,89,91,115,119]}}

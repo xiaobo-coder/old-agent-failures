@@ -1,0 +1,333 @@
+{
+ "_note": "Labels of the original GPT-4o downstream message per item: GPT-6.1-sol judge, agent audit (where audited), final.",
+ "R001": {
+  "judge": "not_applicable",
+  "audit": "not_applicable",
+  "final": "not_applicable"
+ },
+ "R002": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R003": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R004": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R005": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R006": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R007": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R008": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R009": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R010": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R011": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R012": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R013": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R014": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R015": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R016": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R017": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R018": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R019": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R020": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R021": {
+  "judge": "not_applicable",
+  "audit": "not_applicable",
+  "final": "not_applicable"
+ },
+ "R022": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R023": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R024": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R025": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R026": {
+  "judge": "not_applicable",
+  "audit": "not_applicable",
+  "final": "not_applicable"
+ },
+ "R027": {
+  "judge": "kept",
+  "audit": "kept",
+  "final": "kept"
+ },
+ "R028": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R029": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R030": {
+  "judge": "kept",
+  "audit": "kept",
+  "final": "kept"
+ },
+ "R031": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R032": {
+  "judge": "kept",
+  "audit": "kept",
+  "final": "kept"
+ },
+ "R033": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R034": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "R035": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R036": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R037": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R038": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R039": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R040": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R041": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "R042": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "R043": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R044": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R045": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "R046": {
+  "judge": "kept",
+  "audit": "kept",
+  "final": "kept"
+ },
+ "R047": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P01": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "P02": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "P03": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P04": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "P05": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P06": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "P07": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "P08": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P09": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "P10": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P11": {
+  "judge": "not_applicable",
+  "audit": null,
+  "final": "not_applicable"
+ },
+ "P12": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P13": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "P14": {
+  "judge": "upgraded",
+  "audit": "upgraded",
+  "final": "upgraded"
+ },
+ "P15": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P16": {
+  "judge": "kept",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "P17": {
+  "judge": "kept",
+  "audit": null,
+  "final": "kept"
+ },
+ "P18": {
+  "judge": "dropped",
+  "audit": "dropped",
+  "final": "dropped"
+ },
+ "P19": {
+  "judge": "dropped",
+  "audit": "upgraded",
+  "final": "upgraded"
+ }
+}

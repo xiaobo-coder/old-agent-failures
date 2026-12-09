@@ -1,0 +1,6 @@
+a086f73d88d81335e990e997faa2863ebb3d1dfdf1859dfd7ebee49bcea87efc  ADDENDUM-XJUDGE-004.md
+0c210d59293ea4894e1b13380cd34b89e431269d3e7be62c660fa448c16f6767  code/xjudge004.py
+d3729e60050a70b19537ebb06aa82b8638a11c764fd725b18603105a583ceea3  run-lint-xjudge004.json
+8acbe93321f49335b9f98ac5dc3fd87dfaebca29f90d42484482fbdfc7d6c6d8  ../replay-002/code/replay6.py
+3bbe0151146f1ec2d8bd7393844d40f3f67db8455a189a300d3fafdfc2df8822  ../replay-002/code/llm_base.py
+3b97029d95ba1f7c67d5dce5542baab849aa2e507d81c9cbaaee06984547b631  ../replay-002/inputs/items.json

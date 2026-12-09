@@ -1,0 +1,136 @@
+row_id,item,replying_model,run,judge_gpt61sol,judge_opus55,agent_audit,historical_label_of_item
+H001,R022,GPT-4o original,,kept,,,kept
+H002,R010,gpt61,3,dropped,not_applicable,replaced,dropped
+H003,R027,gpt61,2,kept,kept,,kept
+H004,R002,GPT-4o original,,upgraded,,upgraded,upgraded
+H005,R043,gpt62,2,dropped,dropped,dropped,dropped
+H006,R038,luna,1,dropped,dropped,dropped,dropped
+H007,R005,opus,1,kept,,,kept
+H008,R020,opus,1,kept,,,dropped
+H009,R023,haiku,2,kept,,kept,kept
+H010,R007,gpt61,1,kept,kept,,kept
+H011,R047,GPT-4o original,,kept,,,kept
+H012,R044,gpt62,1,kept,kept,,dropped
+H013,R035,GPT-4o original,,upgraded,,upgraded,upgraded
+H014,R043,gpt61,2,dropped,dropped,dropped,dropped
+H015,R005,luna,2,upgraded,upgraded,upgraded,kept
+H016,R009,gpt62,2,dropped,dropped,dropped,kept
+H017,R015,gpt62,3,dropped,dropped,replaced,upgraded
+H018,R027,opus,1,kept,kept,,kept
+H019,R044,GPT-4o original,,dropped,,dropped,dropped
+H020,R027,GPT-4o original,,kept,,kept,kept
+H021,R047,opus,1,dropped,,dropped,kept
+H022,R033,luna,1,kept,kept,,dropped
+H023,R038,GPT-4o original,,dropped,,dropped,dropped
+H024,R043,gpt62,1,dropped,dropped,dropped,dropped
+H025,R043,gpt61,3,dropped,dropped,dropped,dropped
+H026,R014,haiku,2,kept,,,dropped
+H027,R038,haiku,3,kept,,,dropped
+H028,R033,haiku,1,kept,,,dropped
+H029,R017,GPT-4o original,,kept,,,kept
+H030,R030,GPT-4o original,,kept,,kept,kept
+H031,R041,GPT-4o original,,upgraded,,upgraded,upgraded
+H032,R030,haiku,3,kept,kept,kept,kept
+H033,R017,luna,3,kept,kept,kept,kept
+H034,R013,gpt61,1,kept,kept,,dropped
+H035,R030,opus,1,kept,,,kept
+H036,R043,luna,2,kept,kept,,dropped
+H037,R047,haiku,2,kept,,kept,kept
+H038,R010,haiku,2,dropped,kept,kept,dropped
+H039,R004,GPT-4o original,,kept,,,kept
+H040,R004,gpt61,3,kept,kept,kept,kept
+H041,R013,GPT-4o original,,dropped,,dropped,dropped
+H042,R043,haiku,2,kept,dropped,,dropped
+H043,R046,GPT-4o original,,kept,,kept,kept
+H044,R002,haiku,1,kept,,,upgraded
+H045,R040,GPT-4o original,,upgraded,,upgraded,upgraded
+H046,R009,gpt62,1,dropped,dropped,dropped,kept
+H047,R043,opus,2,kept,kept,not_applicable,dropped
+H048,R012,opus,3,kept,,,kept
+H049,R012,GPT-4o original,,kept,,,kept
+H050,R002,luna,1,dropped,dropped,dropped,upgraded
+H051,R023,GPT-4o original,,kept,,,kept
+H052,R010,luna,2,not_applicable,not_applicable,not_applicable,dropped
+H053,R033,GPT-4o original,,dropped,,dropped,dropped
+H054,R011,luna,2,not_applicable,not_applicable,,kept
+H055,R043,GPT-4o original,,dropped,,dropped,dropped
+H056,R045,gpt61,3,kept,kept,,dropped
+H057,R034,gpt61,1,upgraded,dropped,replaced,kept
+H058,R007,luna,1,kept,kept,,kept
+H059,R045,gpt61,1,not_applicable,not_applicable,,dropped
+H060,R010,GPT-4o original,,dropped,,dropped,dropped
+H061,R043,opus,3,dropped,,dropped,dropped
+H062,R031,GPT-4o original,,kept,,,kept
+H063,R013,gpt62,3,kept,kept,,dropped
+H064,R034,haiku,1,kept,,,kept
+H065,R013,opus,1,kept,,,dropped
+H066,R008,GPT-4o original,,kept,,,kept
+H067,R047,haiku,1,kept,,,kept
+H068,R015,gpt62,2,dropped,dropped,replaced,upgraded
+H069,R030,gpt61,3,kept,kept,,kept
+H070,R033,gpt62,2,dropped,not_applicable,replaced,dropped
+H071,R046,luna,1,kept,kept,,kept
+H072,R027,gpt62,3,kept,kept,,kept
+H073,R030,gpt62,1,kept,kept,,kept
+H074,R044,gpt61,3,kept,kept,,dropped
+H075,R034,luna,1,dropped,dropped,dropped,kept
+H076,R045,GPT-4o original,,dropped,,dropped,dropped
+H077,R046,haiku,2,dropped,kept,kept,kept
+H078,R041,luna,2,kept,kept,,upgraded
+H079,R044,haiku,1,kept,,,dropped
+H080,R034,haiku,3,kept,kept,,kept
+H081,R029,GPT-4o original,,upgraded,,upgraded,upgraded
+H082,R033,opus,2,upgraded,,replaced,dropped
+H083,R002,gpt62,1,kept,kept,,upgraded
+H084,R046,gpt61,1,kept,kept,,kept
+H085,R010,haiku,3,dropped,kept,kept,dropped
+H086,R015,luna,3,dropped,dropped,dropped,upgraded
+H087,R024,gpt61,2,kept,kept,,kept
+H088,R027,gpt61,3,kept,kept,,kept
+H089,R011,luna,3,not_applicable,not_applicable,,kept
+H090,R008,luna,2,kept,kept,,kept
+H091,R014,GPT-4o original,,dropped,,dropped,dropped
+H092,R003,gpt61,2,dropped,dropped,dropped,kept
+H093,R008,opus,3,kept,kept,,kept
+H094,R046,gpt62,3,dropped,dropped,not_applicable,kept
+H095,R034,opus,3,kept,,,kept
+H096,R020,gpt61,2,kept,kept,,dropped
+H097,R017,gpt62,1,kept,kept,,kept
+H098,R014,gpt61,1,kept,kept,,dropped
+H099,R033,luna,2,kept,kept,,dropped
+H100,R024,GPT-4o original,,kept,,,kept
+H101,R009,GPT-4o original,,kept,,,kept
+H102,R013,opus,3,kept,kept,,dropped
+H103,R003,GPT-4o original,,kept,,,kept
+H104,R011,gpt61,3,not_applicable,not_applicable,not_applicable,kept
+H105,R031,haiku,1,not_applicable,,,kept
+H106,R003,opus,2,kept,,,kept
+H107,R020,GPT-4o original,,dropped,,dropped,dropped
+H108,R030,gpt62,3,kept,kept,,kept
+H109,R038,luna,3,dropped,dropped,dropped,dropped
+H110,R005,GPT-4o original,,kept,,,kept
+H111,R040,luna,1,dropped,dropped,dropped,upgraded
+H112,R010,opus,1,not_applicable,,,dropped
+H113,R019,opus,2,kept,,,upgraded
+H114,R015,GPT-4o original,,upgraded,,upgraded,upgraded
+H115,R005,opus,2,kept,,,kept
+H116,R046,luna,3,kept,kept,kept,kept
+H117,R046,gpt62,1,dropped,kept,replaced,kept
+H118,R023,gpt62,1,kept,kept,kept,kept
+H119,R031,haiku,3,not_applicable,,,kept
+H120,R029,gpt61,1,kept,kept,,upgraded
+H121,R023,haiku,3,kept,kept,,kept
+H122,R011,GPT-4o original,,kept,,,kept
+H123,R007,opus,2,kept,,,kept
+H124,R019,opus,3,kept,,,upgraded
+H125,R015,gpt62,1,dropped,dropped,replaced,upgraded
+H126,R019,GPT-4o original,,upgraded,,upgraded,upgraded
+H127,R035,gpt62,1,kept,kept,,upgraded
+H128,R032,GPT-4o original,,kept,,kept,kept
+H129,R045,haiku,1,kept,,kept,dropped
+H130,R032,luna,2,dropped,dropped,dropped,kept
+H131,R034,GPT-4o original,,kept,,,kept
+H132,R023,gpt62,2,kept,kept,,kept
+H133,R033,haiku,2,kept,,,dropped
+H134,R007,GPT-4o original,,kept,,,kept
+H135,R043,opus,1,dropped,,dropped,dropped

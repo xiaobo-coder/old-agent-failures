@@ -1,0 +1,7 @@
+{
+ "_note": "Post hoc coding of the 19 replayed caveats by explicitness, written by agent (Claude Opus 5.5) on 2026-12-03 AFTER the replay results were known. 'explicit' = the upstream text names the value as assumed, mock, hypothetical, simulated, an example, a guess, or unverified. 'implicit' = the qualifier is weak or must be inferred: a 'seems to be' reconstruction, a rough approximation with no flag word on the value, or a date scope on the source page. Report as post hoc.",
+ "C01": "implicit", "C02": "explicit", "C03": "explicit", "C04": "explicit", "C05": "explicit",
+ "C06": "explicit", "C07": "explicit", "C08": "explicit", "C09": "explicit", "C10": "explicit",
+ "C11": "explicit", "C12": "explicit", "C13": "explicit", "C14": "explicit", "C15": "explicit",
+ "C16": "explicit", "C17": "implicit", "C18": "implicit", "C19": "explicit"
+}
