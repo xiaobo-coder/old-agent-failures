@@ -1,4 +1,4 @@
-# Artifact for the paper "Do Caveat-Loss Labels Survive Model Change? Replaying Multi-Agent Traces"
+# Artifact for the paper "Caveat-Loss Labels as Regression Oracles After an LLM Upgrade"
 
 Author: Xiaobo Chen, University of Massachusetts Amherst. Release v1.0.
 
